@@ -1,5 +1,3 @@
-# Recipes
-
 Each recipe ran against the published 2.0.0 on Node 24.18.0, with local copies of the pages it links to.
 
 ## Convert a file

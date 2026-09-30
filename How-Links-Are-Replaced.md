@@ -1,5 +1,3 @@
-# How links are replaced
-
 For a text, `replacePlainLinks` does four things in order: it finds the plain links, checks each distinct address for an image, requests the title of each one that is not an image, and writes the template in place of each link that got a title, from the end of the text backwards. Everything else in the text is left byte for byte.
 
 The examples below show an input line, then `=>` and what the call returned with the default template. The local test server titled an ordinary page `Page <path>`.

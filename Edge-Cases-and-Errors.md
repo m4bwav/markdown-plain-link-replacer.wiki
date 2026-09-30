@@ -1,5 +1,3 @@
-# Edge cases and errors
-
 Two kinds of trouble behave differently. A wrong argument throws a `TypeError` at once, before any request. Anything that goes wrong with a page (it fails, is slow, is not HTML, cannot be reached) is silent: the link stays as it was written and the call succeeds. This page lists both.
 
 ## A link was left unchanged

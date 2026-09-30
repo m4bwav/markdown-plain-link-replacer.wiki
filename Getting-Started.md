@@ -1,5 +1,3 @@
-# Getting started
-
 ## Install
 
 <!-- outputs: skip (npm's own install lines carry a timing) -->

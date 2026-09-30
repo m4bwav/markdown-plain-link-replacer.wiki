@@ -1,5 +1,3 @@
-# API reference
-
 The package exports one function, `replacePlainLinks`, as a named export and inside the default export (`{replacePlainLinks}`), from both the ES module and the CommonJS build. It has two forms: without a callback it returns a Promise (added in 2.0.0); with a callback it is the 1.x call.
 
 | Export | Introduced in |

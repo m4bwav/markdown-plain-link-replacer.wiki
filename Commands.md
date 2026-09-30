@@ -1,5 +1,3 @@
-# Commands
-
 The package installs one command, `markdown-plain-link-replacer`. It reads a markdown text from an argument, a file or standard input, replaces its plain links as the library does ([How links are replaced](How-Links-Are-Replaced)), and prints the result to standard output. The examples ran the published 2.0.0's `dist/cli.mjs` on Node 24.18.0.
 
 ```console

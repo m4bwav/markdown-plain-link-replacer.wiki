@@ -1,5 +1,3 @@
-# Versions and upgrading
-
 ## Versions on npm
 
 | Version | Published | Notes |

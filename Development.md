@@ -1,5 +1,3 @@
-# Development
-
 The repository is [m4bwav/markdown-plain-link-replacer](https://github.com/m4bwav/markdown-plain-link-replacer). Version 2 is TypeScript in `src/`, built by tsdown into an ES module and a CommonJS build, each with its declaration file, plus the command line tool `dist/cli.mjs`.
 
 ## Layout

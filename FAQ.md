@@ -1,5 +1,3 @@
-# FAQ
-
 The repository has no issues filed, so these are the questions the rest of the wiki answers at length, with a pointer to each.
 
 ## Why was my link not replaced?
