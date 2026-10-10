@@ -1,1 +1,1 @@
-This wiki describes markdown-plain-link-replacer 2.0.0 and was last updated on 2026-09-30. The library is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/markdown-plain-link-replacer/issues).
+This wiki describes markdown-plain-link-replacer 2.0.0 and was last updated on 2026-09-30. The library is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/markdown-plain-link-replacer/issues). On npm: [markdown-plain-link-replacer](https://www.npmjs.com/package/markdown-plain-link-replacer).
